@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1767874742;_ci_previous_url|s:40:"http://localhost:8080/index.php/supplier";id|s:1:"1";fullname|s:19:"Administrator Utama";email|s:15:"admin@gmail.com";role|s:5:"admin";isLoggedIn|b:1;error|s:93:"Gagal menghapus! Supplier ini masih menyuplai 1 produk. Hapus/edit produknya terlebih dahulu.";__ci_vars|a:1:{s:5:"error";s:3:"old";}
